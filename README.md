@@ -17,7 +17,8 @@ OBS storage filesystem for Laravel based on [zing/flysystem-obs](https://github.
 
 | Version | Illuminate | PHP Version | Status                  |
 |:--------|:-----------|:------------|:------------------------|
-| 2.x     | 9.x        | >= 8.0      | Active support :rocket: |
+| 3.x     | 12.x       | >= 8.2      | Active support :rocket: |
+| 2.x     | 9.x        | >= 8.0      | Active support          |
 | 1.x     | 6.x - 8.x  | >= 7.2      | Active support          |
 
 Require Laravel Flysystem OBS using [Composer](https://getcomposer.org):
