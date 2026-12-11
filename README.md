@@ -2,16 +2,16 @@
 
 OBS storage filesystem for Laravel based on [zing/flysystem-obs](https://github.com/zingimmick/flysystem-obs)
 
-[![Build Status](https://github.com/zingimmick/laravel-flysystem-obs/actions/workflows/tests.yml/badge.svg?branch=2.x)](https://github.com/zingimmick/laravel-flysystem-obs/actions)
-[![Code Coverage](https://codecov.io/gh/zingimmick/laravel-flysystem-obs/branch/2.x/graph/badge.svg)](https://codecov.io/gh/zingimmick/laravel-flysystem-obs)
+[![Build Status](https://github.com/zingimmick/laravel-flysystem-obs/actions/workflows/tests.yml/badge.svg?branch=3.x)](https://github.com/zingimmick/laravel-flysystem-obs/actions)
+[![Code Coverage](https://codecov.io/gh/zingimmick/laravel-flysystem-obs/branch/3.x/graph/badge.svg)](https://codecov.io/gh/zingimmick/laravel-flysystem-obs)
 [![Latest Stable Version](https://poser.pugx.org/zing/laravel-flysystem-obs/v/stable.svg)](https://packagist.org/packages/zing/laravel-flysystem-obs)
 [![Total Downloads](https://poser.pugx.org/zing/laravel-flysystem-obs/downloads)](https://packagist.org/packages/zing/laravel-flysystem-obs)
 [![Latest Unstable Version](https://poser.pugx.org/zing/laravel-flysystem-obs/v/unstable.svg)](https://packagist.org/packages/zing/laravel-flysystem-obs)
 [![License](https://poser.pugx.org/zing/laravel-flysystem-obs/license)](https://packagist.org/packages/zing/laravel-flysystem-obs)
 
 > **Requires**
-> - **[PHP 8.0+](https://php.net/releases/)**
-> - **[Laravel 9.0+](https://laravel.com/docs/releases)**
+> - **[PHP 8.2+](https://php.net/releases/)**
+> - **[Laravel 12.0+](https://laravel.com/docs/releases)**
 
 ## Version Information
 
